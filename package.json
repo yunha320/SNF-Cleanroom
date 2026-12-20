@@ -1,0 +1,16 @@
+{
+  "name": "snf-cleanroom",
+  "version": "1.0.0",
+  "description": "SNF Cleanroom multiplayer pixel art game",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "test": "node --test inventory.test.mjs rounds.test.mjs room.test.mjs"
+  },
+  "dependencies": {"react": "19.2.6", "react-dom": "19.2.6", "lucide-react": "1.31.0"},
+  "devDependencies": {"vite": "8.0.13"}
+}
