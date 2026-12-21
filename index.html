@@ -4,11 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#13274f" />
-    <link rel="icon" href="/favicon.svg" />
+    <link rel="icon" href="./favicon.svg" />
     <title>SNF Cleanroom</title>
+    <style>body{margin:0;background:#90c6ff}#root>p{font:600 18px system-ui;text-align:center;color:#13274f;margin-top:40vh}</style>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/main.tsx"></script>
+    <div id="root"><p>Loading SNF Cleanroom… <a href="https://cleanroom-club.firmwaxwing5.chatgpt.site/">Open the original game</a></p></div>
+    <script type="module">
+      // Vite supplies import.meta.env. GitHub Pages serves the prebuilt module directly.
+      if (import.meta.env) {
+        import('./main.tsx')
+      } else {
+        const game = './snf-game.js'
+        import(/* @vite-ignore */ game)
+      }
+    </script>
   </body>
 </html>
